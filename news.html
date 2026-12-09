@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News &amp; Announcements — Bhutan Youth Development Fund</title>
+  <meta name="description" content="Latest news, vacancies, scholarships and events from the Bhutan Youth Development Fund.">
+  <link rel="icon" href="assets/img/web_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="news">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero" style="background-image:url('assets/img/Skills-Development.jpg')">
+      <div class="container">
+        <span class="kicker" style="color:var(--gold)">Stay Updated</span>
+        <h1>News &amp; Announcements</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>News</span></nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter news">
+          <button class="is-active" data-filter="all">All</button>
+          <button data-filter="hiring">Vacancies</button>
+          <button data-filter="scholarship">Scholarships</button>
+          <button data-filter="events">Events &amp; News</button>
+        </div>
+        <div class="news-grid" id="news"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer" data-newsletter></div>
+
+  <script>
+    /* Edit this list to add news. [date (YYYY-MM-DD), category, title, summary, image (optional)] */
+    const NEWS = [
+      ["2026-11-09", "hiring", "We Are Hiring: School Well-being Counsellor", "Nazhoen Pelri School, Thimphu, is seeking a School Well-being Counsellor to start in February 2027.", "sk1-5.jpg", "news-we-are-hiring-school-well-being-counsellor.html"],
+      ["2026-11-09", "hiring", "We Are Hiring: Primary Teachers (4 Positions)", "Nazhoen Pelri School is recruiting four primary teachers to join its place-based learning team.", "", "news-we-are-hiring-primary-teachers-4-positions.html"],
+      ["2026-11-09", "hiring", "Inspire Middle School Learners at Nazhoen Pelri School!", "Three Middle School Facilitators/Teachers are needed for Grades 7–8.", "", "news-inspire-middle-school-learners-at-nazhoen-pelri-school.html"],
+      ["2026-11-06", "hiring", "Nurture a Lifelong Love of Reading at NPS!", "We are looking for a Librarian for Nazhoen Pelri School, Thimphu, starting February 2027.", "", "news-nurture-a-lifelong-love-of-reading-at-nps.html"],
+      ["2026-11-06", "hiring", "Empower the Next Generation of Digital Innovators at NPS!", "Two ICT Facilitators/Teachers are wanted to lead digital learning.", "", "news-empower-the-next-generation-of-digital-innovators-at-nps.html"],
+      ["2026-11-05", "hiring", "We Are Hiring: ELC Facilitators (3 Positions)", "Early Learning Centre facilitators are needed at Nazhoen Pelri School.", "", "news-we-are-hiring-elc-facilitators-3-positions.html"],
+      ["2026-10-01", "hiring", "We Are Hiring: Vice Principal at NPS", "Nazhoen Pelri School (ELC–Grade 8), Thimphu, seeks an experienced Vice Principal.", "", "news-we-are-hiring-vice-principal-at-nps.html"],
+      ["2026-04-21", "scholarship", "100% Scholarship at UWC Mahindra College", "A full scholarship under Her Majesty's Fourth Druk Gyalpo Scholarship for the August 2026 intake.", "scholarship-post.png", "news-100-scholarship-at-uwc-mahindra-college.html"],
+      ["2026-03-09", "scholarship", "Scholarship Applications Now Open!", "Partial scholarships are open for the 2026 intake, running August 2026 to August 2028.", "", "news-scholarship-applications-now-open.html"],
+      ["2026-02-03", "hiring", "Vacancy: Communication and Development Officer", "YDF is recruiting a Communication and Development Officer based in Thimphu.", "web.jpg", "news-vacancy-communication-and-development-officer.html"],
+      ["2025-06-16", "events", "Celebrating the Foundation Day of the Bhutan YDF", "YDF marked its Foundation Day with a Rimdro ceremony at Nazhoen Pelri School.", "foundation-day.jpeg", "news-celebrating-the-foundation-day-of-the-bhutan-ydf.html"],
+      ["2025-05-12", "hiring", "Vacancy Announcement: Programmes Officer", "YDF invites applications for the position of Programmes Officer.", "", "news-vacancy-announcement-programmes-officer.html"],
+      ["2025-04-25", "hiring", "Vacancy Announcement: Communications Officer", "YDF invites applications for the position of Communications Officer.", "", "news-vacancy-announcement-communications-officer.html"],
+      ["2025-03-27", "events", "Winners of the 17th Golden Youth Award Announced", "The Bhutan Youth Development Fund announces the winners of the 17th Golden Youth Award.", "GYA-224.jpg", "news-winners-of-the-17th-golden-youth-award-announced.html"],
+      ["2025-02-21", "scholarship", "YDF–UWC Partial Scholarship Announcement 2025", "Partial scholarships for Class X graduates for the August 2025 to August 2027 programme.", "", "news-ydf-uwc-partial-scholarship-announcement-2025.html"],
+      ["2025-02-10", "events", "Her Majesty the Queen Mother Conferred Honorary Doctorate", "Murdoch University, Australia, conferred an honorary doctorate on Her Majesty Queen Mother Tseyring Pem Wangchuck on 9 February 2025.", "MU.jpg", "news-her-majesty-the-queen-mother-conferred-honorary-doctorate.html"],
+      ["2025-02-06", "events", "Vice President's Message", "A message from HRH Ashi Chimi Yangzom Wangchuck, Vice President of YDF.", "VC.jpg", "vice-president-message.html"],
+      ["2025-02-06", "events", "President's Message", "A message from Her Majesty the Queen Mother, President of YDF.", "presidents-message-portrait.jpg", "president-message.html"],
+      ["2025-01-28", "hiring", "Vacancy: Bhutan Institute of Wellbeing", "The Bhutan Institute of Wellbeing is recruiting.", "", "news-vacancy-bhutan-institute-of-wellbeing.html"]
+    ];
+    const CAT = { hiring: "We Are Hiring", scholarship: "Scholarship", events: "Events & News" };
+    const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    document.getElementById("news").innerHTML = NEWS.map(([d, cat, title, sum, img, link]) => {
+      const [y, m, day] = d.split("-");
+      const date = `<div class="news-card__date"><strong>${day}</strong><small>${MON[+m - 1]} ${y}</small></div>`;
+      const url = link || "news.html";
+      return `<article class="news-card reveal${img ? "" : " news-card--text"}" data-cat="${cat}">
+        ${img ? `<div class="news-card__img"><img src="assets/img/${img}" alt="" loading="lazy">${date}</div>`
+              : `<div style="position:relative;height:96px;background:linear-gradient(135deg,var(--light),var(--tan-line))">${date}</div>`}
+        <div class="news-card__body">
+          <span class="news-card__cat">${CAT[cat]}</span>
+          <h3>${esc(title)}</h3>
+          <p>${esc(sum)}</p>
+          <a href="${url}" class="link-more">Read More</a>
+        </div>
+      </article>`;
+    }).join("");
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate — Bhutan Youth Development Fund</title>
+  <meta name="description" content="Support the youth of Bhutan. Donate to YDF from Bhutan, the USA, Australia or anywhere in the world.">
+  <link rel="icon" href="assets/img/web_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="donate">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero" style="background-image:url('assets/img/health-well-being.jpg')">
+      <div class="container">
+        <span class="kicker" style="color:var(--gold)">Every Gift Counts</span>
+        <h1>Make a Donation</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Donate</span></nav>
+      </div>
+    </section>
+
+    <section class="section section--light">
+      <div class="container donate-wrap">
+        <div class="reveal">
+          <span class="kicker">Why Give</span>
+          <h2>Small Gifts, <span class="brush">Big Change</span></h2>
+          <p>Your donation, no matter how small, adds up to help young people across Bhutan — funding scholarships, recovery and well-being programmes, green enterprises and the care of young monks.</p>
+          <ul class="checklist">
+            <li>Nu. 250 a month joins the “250 for Youth” giving circle</li>
+            <li>Nu. 500 a month sponsors a young monk</li>
+            <li>Every gift is audited by the Royal Audit Authority of Bhutan</li>
+          </ul>
+          <p>Choose an amount, then complete your gift using one of the bank transfer options below. For other ways to give, <a href="contact.html" style="color:var(--accent)">contact us</a>.</p>
+        </div>
+        <div class="donate-box reveal" data-delay="1" data-donate>
+          <h3>Choose Your Gift</h3>
+          <div class="currency-toggle">
+            <button type="button" class="is-active" data-cur="BTN">Nu. (BTN)</button>
+            <button type="button" data-cur="USD">USD</button>
+          </div>
+          <form>
+            <div class="amounts"></div>
+            <div class="field"><input type="number" name="custom" min="1" placeholder="Give a custom amount" aria-label="Custom amount"></div>
+            <div class="field">
+              <select name="fund" aria-label="Designate your gift">
+                <option>Where it's needed most</option>
+                <option>Sponsor a Monk</option>
+                <option>Scholarships &amp; Education</option>
+                <option>Climate Action — Nurture A Tree</option>
+                <option>Health &amp; Well-being</option>
+                <option>Youth Entrepreneurship</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <div class="field"><input type="text" name="name" placeholder="Full name" required aria-label="Full name"></div>
+              <div class="field"><input type="email" name="email" placeholder="Email address" required aria-label="Email"></div>
+            </div>
+            <div class="donate-total"><span>Donation Total:</span><strong data-total>Nu. 0</strong></div>
+            <button class="btn" style="width:100%">Continue to Payment Details</button>
+            <div class="form-msg" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bank-details">
+      <div class="container">
+        <div class="section-head text-center reveal">
+          <span class="kicker">Ways to Give</span>
+          <h2>Bank Transfer Details</h2>
+          <p>Give directly to YDF in Bhutan, or through our partners abroad.</p>
+        </div>
+        <div class="bank-grid">
+          <div class="bank-card reveal">
+            <span class="kicker">Within Bhutan</span>
+            <h3>Bhutan Youth Development Fund</h3>
+            <table class="bank-table">
+              <tr><td>Bhutan National Bank</td><td>641285731 <button class="copy-btn" data-copy="641285731">Copy</button></td></tr>
+              <tr><td>Bank of Bhutan</td><td>100914782 <button class="copy-btn" data-copy="100914782">Copy</button></td></tr>
+              <tr><td>Tashi Bank</td><td>730045821 <button class="copy-btn" data-copy="730045821">Copy</button></td></tr>
+              <tr><td>Druk Punjab National Bank</td><td>110210004361 <button class="copy-btn" data-copy="110210004361">Copy</button></td></tr>
+              <tr><td>Bhutan Development Bank Ltd.</td><td>000127120098 <button class="copy-btn" data-copy="000127120098">Copy</button></td></tr>
+            </table>
+          </div>
+          <div class="bank-card reveal" data-delay="1" id="monk">
+            <span class="kicker">Sponsor a Monk</span>
+            <h3>Nu. 500 / Month per Monk</h3>
+            <p>Provides food, clothing, medical care and educational materials for one of the 2,000+ young monks we support across 10 monasteries.</p>
+            <table class="bank-table">
+              <tr><td>Bhutan National Bank</td><td>640256041 <button class="copy-btn" data-copy="640256041">Copy</button></td></tr>
+              <tr><td>Druk Punjab National Bank</td><td>110210003043 <button class="copy-btn" data-copy="110210003043">Copy</button></td></tr>
+              <tr><td>Bank of Bhutan</td><td>100600800 <button class="copy-btn" data-copy="100600800">Copy</button></td></tr>
+            </table>
+          </div>
+          <div class="bank-card reveal">
+            <span class="kicker">From the USA &amp; Worldwide</span>
+            <h3>Through the Bhutan Foundation</h3>
+            <p>The Bhutan Foundation is a 501(c)(3) organisation (Federal ID 13-3376290) that receives US donations on behalf of YDF and other Bhutanese NGOs. Tax receipts are issued at the end of the year.</p>
+            <p>International transfers are received through Citibank, account name <strong>“Bhutan Foundation”</strong>.</p>
+            <img src="assets/img/citi-bank.jpeg" alt="Citibank transfer details for the Bhutan Foundation" loading="lazy" style="border-radius:var(--radius);max-width:320px">
+          </div>
+          <div class="bank-card reveal" data-delay="1">
+            <span class="kicker">From Australia</span>
+            <h3>Through Myriad Australia</h3>
+            <table class="bank-table">
+              <tr><td>Bank</td><td>ANZ</td></tr>
+              <tr><td>Beneficiary</td><td>Myriad Australia</td></tr>
+              <tr><td>BSB</td><td>013-400</td></tr>
+              <tr><td>Account</td><td>476055509 <button class="copy-btn" data-copy="476055509">Copy</button></td></tr>
+              <tr><td>SWIFT / BIC (from outside Australia)</td><td>ANZBAU3MXXX</td></tr>
+            </table>
+          </div>
+        </div>
+        <p class="form-note text-center" style="margin-top:40px">After making a transfer, please email <a href="mailto:info@bhutanyouth.org" style="color:var(--accent)">info@bhutanyouth.org</a> with your name and the amount so we can thank you and issue a receipt.</p>
+      </div>
+    </section>
+
+    <section class="cta-band cta-band--accent">
+      <div class="container">
+        <div><span class="kicker">Questions?</span><h2>We're Happy to Help You Give</h2></div>
+        <a href="contact.html" class="btn btn--dark">Contact Us</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
