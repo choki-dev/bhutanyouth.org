@@ -34,9 +34,9 @@
   --dark-2: var(--navy-2);
   --light: var(--tan-tint);
 
-  --font-head: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
-  --font-label: "Poppins", "Helvetica Neue", Arial, sans-serif;
-  --font-body: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  --font-head: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --font-label: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Barlow", "Helvetica Neue", Arial, sans-serif;
 
   --header-h: 88px;
   --radius: 0;
@@ -152,16 +152,16 @@ h4 { font-size: 1.35rem; }
 .logo { display: flex; align-items: center; gap: 14px; }
 .logo img { width: 68px; height: 68px; }
 .logo__text { font-family: var(--font-head); line-height: 1.05; text-transform: uppercase; color: var(--navy); }
-.logo__text strong, .logo__text small { display: block; font-size: 1.05rem; font-weight: 700; letter-spacing: .03em; }
+.logo__text strong, .logo__text small { display: block; font-size: 1.2rem; font-weight: 700; letter-spacing: .02em; }
 
 .header nav { margin-left: auto; display: flex; }
 @media (min-width: 961px) {
   .header__inner { width: min(1640px, 100% - 60px); margin-inline: auto; padding-left: 0; }
   .logo { flex: none; }
-  .nav > li > a { padding: 0 11px; }
+  .nav > li > a { padding: 0 13px; }
   .header__actions { margin-left: 10px; }
   .header__social { padding: 0 12px 0 6px; }
-  .header__donate { padding: 0 24px; }
+  .header__donate { padding: 0 30px; }
 }
 .logo__text, .nav > li > a, .header__donate { white-space: nowrap; }
 .nav { display: flex; align-items: stretch; }
@@ -169,7 +169,7 @@ h4 { font-size: 1.35rem; }
 .nav > li > a {
   display: flex; align-items: center; gap: 6px;
   font-family: var(--font-label); font-weight: 600;
-  font-size: .875rem; letter-spacing: .04em; text-transform: uppercase;
+  font-size: 1rem; letter-spacing: .06em; text-transform: uppercase;
   color: var(--navy); padding: 0 18px;
 }
 .nav > li > a.is-active, .nav > li > a:hover { color: var(--brown); }
@@ -186,7 +186,7 @@ h4 { font-size: 1.35rem; }
 .header__actions { display: flex; align-items: stretch; margin-left: 24px; }
 .header__donate {
   display: flex; align-items: center; padding: 0 44px; background: var(--blue); color: var(--white);
-  font-family: var(--font-label); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; font-size: .875rem;
+  font-family: var(--font-label); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: 1rem;
 }
 .header__donate:hover { background: var(--orange); color: var(--white); }
 .burger {
