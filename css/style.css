@@ -466,7 +466,7 @@ h4 { font-size: 1.35rem; }
 .newsletter-section { padding-bottom: 120px; }
 
 /* ---------- Footer ---------- */
-.footer { background: var(--sun); color: var(--navy); font-size: .96rem; }
+.footer { background: var(--white); color: var(--navy); font-size: .96rem; border-top: 1px solid var(--tan-line); }
 .footer__news { text-align: center; padding: 110px 0 100px; border-bottom: 1px solid rgba(12,6,1,.12); }
 .footer__news h2 { color: var(--navy); margin-bottom: 36px; }
 .footer__news .kicker::after { content: ""; width: 14px; height: 2px; background: currentColor; }
@@ -480,10 +480,12 @@ h4 { font-size: 1.35rem; }
 .footer__contact li { display: flex; gap: 12px; margin-bottom: 14px; }
 .footer__contact svg { width: 17px; height: 17px; fill: var(--navy); flex: none; margin-top: 4px; }
 .footer__contact + .social { margin-top: 22px; }
-.footer .social a { background: var(--navy-2); width: 44px; height: 44px; color: var(--navy); }
+.footer .social a { background: var(--sun-tint); width: 44px; height: 44px; color: var(--navy); }
 .footer .social a:hover { background: var(--blue); }
-.footer__bottom { background: var(--flame); color: var(--navy); border-top: 1px solid rgba(12,6,1,.18); padding: 22px 0; font-size: .92rem; }
+.footer__bottom { background: var(--white); color: var(--text); border-top: 1px solid var(--tan-line); padding: 22px 0; font-size: .92rem; }
 .footer__bottom .container { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.footer .subscribe input { border: 1px solid var(--tan); border-right: 0; }
+@media (max-width: 640px) { .footer .subscribe input { border-right: 1px solid var(--tan); } }
 .to-top {
   position: fixed; right: 0; bottom: 0; z-index: 90; width: 56px; height: 56px;
   background: var(--blue); color: var(--navy); border: 0; cursor: pointer; font-size: 1.2rem;
@@ -959,6 +961,6 @@ a.program__img { display: block; }
 .post-doc:hover small { color: var(--navy); }
 /* buttons sitting on an orange block are white */
 .intro__box .btn, .impact__stats .btn, .section--dark .btn, .voices .btn, .mv-card:not(.mv-card--accent) .btn,
-.msg-hero .btn, .msg-other__card .btn, .apply-box .btn, .letter-speech .btn, .footer .btn, .newsletter .btn { background: var(--white); color: var(--navy); }
+.msg-hero .btn, .msg-other__card .btn, .apply-box .btn, .letter-speech .btn, .newsletter .btn { background: var(--white); color: var(--navy); }
 .intro__box .btn:hover, .impact__stats .btn:hover, .section--dark .btn:hover, .voices .btn:hover, .mv-card:not(.mv-card--accent) .btn:hover,
-.msg-hero .btn:hover, .msg-other__card .btn:hover, .apply-box .btn:hover, .letter-speech .btn:hover, .footer .btn:hover, .newsletter .btn:hover { background: var(--sun-tint); color: var(--navy); }
+.msg-hero .btn:hover, .msg-other__card .btn:hover, .apply-box .btn:hover, .letter-speech .btn:hover, .newsletter .btn:hover { background: var(--sun-tint); color: var(--navy); }
